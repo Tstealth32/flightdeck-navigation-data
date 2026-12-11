@@ -476,8 +476,67 @@
       ],
       "archive": "panel-aircraft-a320-owner-2026.10.18.209.fdpack",
       "url": "https://github.com/Tstealth32/flightdeck-navigation-data/releases/download/optional-cockpit-2026.10.18.209/panel-aircraft-a320-owner-2026.10.18.209.fdpack"
+    },
+    {
+      "id": "panel-cockpit-door-video",
+      "title": "Cockpit Door Videos",
+      "version": "2026.12.11.2",
+      "free": true,
+      "bytes": 30960225,
+      "installedBytes": 31104858,
+      "sha256": "9ed6d09a13e890d70a7eff4e6a169c5d506bf04ca0c9d1b0bb50057f2fe1771b",
+      "manifestSha256": "03ba66ef91b455cc8e2edee8b58f64da79d10bb8b4ede1295847a510825ac16d",
+      "files": [
+        {
+          "path": "video/door-20261211082846.mp4",
+          "bytes": 2568571,
+          "sha256": "58d82c7822c78771e17b364e705557287b9f78f7088bf37d9238d88597f20cc8"
+        },
+        {
+          "path": "video/door-20261211084058.mp4",
+          "bytes": 4235873,
+          "sha256": "cf58c51e73ee424fd1e79b71246f4a8858fc09a2dd4d4a57b3df08270a7d996c"
+        },
+        {
+          "path": "video/door-20261211085211.mp4",
+          "bytes": 3626183,
+          "sha256": "de75f95af39158dd88606c1dfc0434449bc6834205b79092196b774d01701113"
+        },
+        {
+          "path": "video/door-20261211085714.mp4",
+          "bytes": 3396459,
+          "sha256": "b50a88ef9c09f631fdf3d42296c5ac417d4afc7f81d67aafd9cd44445a427fae"
+        },
+        {
+          "path": "video/door-20261211091050.mp4",
+          "bytes": 3664494,
+          "sha256": "80b37af4ccd00551b6a1fe79f60cb9d8efbfaf73e970d5d5b0a7e04d4ac0226a"
+        },
+        {
+          "path": "video/door-20261211091623.mp4",
+          "bytes": 3267720,
+          "sha256": "0342442c02127d21fb46f0c54523a63091cd511bbc1d6f6c64f3daa4cab260f1"
+        },
+        {
+          "path": "video/door-20261211094506.mp4",
+          "bytes": 3299079,
+          "sha256": "bb6e4537d6f54aee9d941c240f26049e95118e204efb458413e71a1239ad3954"
+        },
+        {
+          "path": "video/door-20261211094821.mp4",
+          "bytes": 3295538,
+          "sha256": "c024ae307537e4545d7d21f1c2638e482df482a63e51dc08fdc19fc3bcde6651"
+        },
+        {
+          "path": "video/door-20261211124800.mp4",
+          "bytes": 3750941,
+          "sha256": "f9600f54754a41fb3a9a4e7d03609556dbf686d8f6c7033b4b3063fb48bbeb2f"
+        }
+      ],
+      "archive": "panel-cockpit-door-video-2026.12.11.2.fdpack",
+      "url": "https://github.com/Tstealth32/flightdeck-navigation-data/releases/download/optional-cockpit-2026.12.11.2/panel-cockpit-door-video-2026.12.11.2.fdpack"
     }
   ],
   "compatibility": "cockpit-models-v1",
-  "sequence": 2
+  "sequence": 3
 }
